@@ -12,6 +12,15 @@ img {
   font-weight: 900;
 }
 
+.one, .two, .title {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  text-align: center;
+
+}
+
+
 /* do not edit this footer */
 .footer {
   position: fixed;
