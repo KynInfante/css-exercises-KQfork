@@ -38,12 +38,12 @@ input {
 .header, .footer {
   justify-content: space-between;
   position: fixed;
+  left: 0;
+  right: 0;
 }
 
 .header {
   top: 0;
-  left: 0;
-  right: 0;
 }
 
 .content {
@@ -55,8 +55,6 @@ input {
 .footer {
   background-color: #eee;
   bottom: 0;
-  left: 0;
-  right: 0;
 }
 
 a, ul {
